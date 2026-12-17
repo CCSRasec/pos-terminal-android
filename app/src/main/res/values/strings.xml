@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">POS Terminal</string>
+
+    <string name="amount_title">Nova venda</string>
+    <string name="amount_hint">Digite o valor</string>
+    <string name="amount_below_minimum">Valor mínimo: %1$s</string>
+    <string name="amount_above_maximum">Valor máximo: %1$s</string>
+    <string name="amount_continue">Continuar</string>
+    <string name="keypad_backspace">Apagar</string>
+    <string name="keypad_clear">Limpar</string>
+    <string name="history_open">Vendas do dia</string>
+
+    <string name="method_title">Forma de pagamento</string>
+    <string name="method_debit">Débito</string>
+    <string name="method_credit_full">Crédito à vista</string>
+    <string name="method_credit_installments">Crédito parcelado</string>
+    <string name="method_installment_option">%1$dx de %2$s</string>
+    <string name="method_installment_option_uneven">1x de %1$s + %2$dx de %3$s</string>
+    <string name="method_installments_unavailable">Parcelamento a partir de %1$s (parcela mínima de %2$s)</string>
+    <string name="navigate_back">Voltar</string>
+
+    <string name="payment_waiting_card">Aproxime, insira ou passe o cartão</string>
+    <string name="payment_card_detected">Cartão %1$s %2$s</string>
+    <string name="payment_processing">Processando…</string>
+    <string name="payment_approved">Pagamento aprovado</string>
+    <string name="payment_declined">Pagamento negado</string>
+    <string name="payment_failed">Não foi possível iniciar o pagamento</string>
+    <string name="payment_retry">Tentar novamente</string>
+    <string name="payment_new_sale">Nova venda</string>
+    <string name="receipt_title">Via do cliente</string>
+
+    <string name="decline_insufficient_funds">Saldo insuficiente</string>
+    <string name="decline_expired_card">Cartão vencido</string>
+    <string name="decline_invalid_pin">Senha inválida</string>
+    <string name="decline_not_permitted">Transação não permitida para este cartão</string>
+    <string name="decline_do_not_honor">Transação não autorizada pelo emissor</string>
+    <string name="decline_suspected_fraud">Transação não autorizada. Oriente o cliente a contatar o banco</string>
+    <string name="decline_issuer_unavailable">Emissor indisponível. Tente novamente</string>
+    <string name="decline_terminal_error">Falha de comunicação com a adquirente</string>
+    <string name="decline_unknown">Transação negada</string>
+
+    <string name="history_title">Vendas do dia</string>
+    <string name="history_empty">Nenhuma venda hoje</string>
+    <string name="history_total_approved">Total aprovado: %1$s</string>
+    <plurals name="history_pending_sync">
+        <item quantity="one">%1$d venda pendente de envio</item>
+        <item quantity="many">%1$d vendas pendentes de envio</item>
+        <item quantity="other">%1$d vendas pendentes de envio</item>
+    </plurals>
+    <string name="history_retry_sync">Reenviar</string>
+    <string name="history_refund">Estornar</string>
+    <string name="history_receipt">Comprovante</string>
+    <string name="history_refund_confirm_title">Estornar venda?</string>
+    <string name="history_refund_confirm_text">O valor de %1$s será devolvido ao cliente.</string>
+    <string name="history_refund_confirm">Estornar</string>
+    <string name="history_refund_done">Estorno aprovado</string>
+    <string name="history_refund_declined">Estorno negado: %1$s</string>
+    <string name="history_refund_not_found">Transação não encontrada</string>
+    <string name="history_refund_not_approved">Só vendas aprovadas podem ser estornadas</string>
+    <string name="history_refund_already_refunded">Esta venda já foi estornada</string>
+    <string name="history_refund_different_day">Estorno só no mesmo dia da venda</string>
+    <string name="close">Fechar</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="status_approved">Aprovada</string>
+    <string name="status_declined">Negada</string>
+    <string name="status_refunded">Estornada</string>
+    <string name="status_in_progress">Em andamento</string>
+    <string name="sync_pending">Envio pendente</string>
+    <string name="sync_sent">Enviada</string>
+    <string name="sync_failed">Falha no envio</string>
+    <string name="sync_not_ready">—</string>
+</resources>
